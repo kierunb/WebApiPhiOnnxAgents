@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Client/AGUIWebChatClient.csproj" />
+  <Project Path="ConsoleAgentWorkflows/ConsoleAgentWorkflows.csproj" Id="2d436fde-fbf2-45be-90e5-6dd72a9e4ced" />
+  <Project Path="ConsoleAppOnnx/ConsoleAppOnnx.csproj" Id="a1330836-b000-4c8c-911d-42877b079984" />
+  <Project Path="WebApiPhiOnnxAgents/WebApiPhiOnnxAgents.csproj" />
+</Solution>
