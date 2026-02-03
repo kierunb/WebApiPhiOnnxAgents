@@ -16,6 +16,7 @@ IChatClient chatClientAzure = new AzureOpenAIClient(
 
 await RunSimpleAgentWorkflow(chatClientAzure);
 
+
 static async Task RunSimpleAgentWorkflow(IChatClient chatClient)
 {
     var writerAgent = chatClient.AsAIAgent(
